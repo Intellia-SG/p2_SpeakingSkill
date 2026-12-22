@@ -1,6 +1,4 @@
 import OwlMascot from '../components/OwlMascot';
-import UnitCard from '../components/UnitCard';
-import { ADVENTURE_UNITS } from '../data/units';
 import './WelcomePage.css';
 
 export default function WelcomePage({ onStartAdventure }) {
@@ -29,23 +27,6 @@ export default function WelcomePage({ onStartAdventure }) {
 
         <div className="hero__mascot">
           <OwlMascot />
-        </div>
-      </section>
-
-      <section className="mission-preview" aria-labelledby="mission-preview-heading">
-        <div className="mission-preview__header">
-          <h2 id="mission-preview-heading" className="mission-preview__title">
-            Your Speaking Units
-          </h2>
-          <p className="mission-preview__subtitle">
-            Nine exciting speaking missions are waiting for you!
-          </p>
-        </div>
-
-        <div className="mission-preview__grid">
-          {ADVENTURE_UNITS.map((unit) => (
-            <UnitCard key={unit.id} unit={unit} />
-          ))}
         </div>
       </section>
     </main>
